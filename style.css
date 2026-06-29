@@ -1,0 +1,201 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E RESETS
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f5f0; /* Bege claro suave para o fundo */
+    color: #1e293b;            /* Azul escuro grafite para melhor leitura */
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   MENU SUPERIOR ORGANIZADO
+   ========================================================================== */
+header {
+    background-color: #0f172a; /* Azul escuro quase preto bem moderno */
+    color: #ffffff;
+    padding: 20px 0;
+    position: sticky;          /* Faz o menu fixar no topo ao rolar a página */
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #38bdf8; /* Detalhe em linha Azul Claro */
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between; /* Alinha o título à esquerda e o menu à direita */
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #38bdf8; /* Azul claro em destaque */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #f1f5f9;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s ease; /* Transição suave ao passar o mouse */
+}
+
+nav ul li a:hover {
+    color: #38bdf8; /* Transforma o link em azul claro no hover */
+}
+
+/* ==========================================================================
+   SEÇÃO HERO (DESTAQUE PRINCIPAL)
+   ========================================================================== */
+.hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); /* Gradiente Azul Escuro */
+    color: #ffffff;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom: 4px solid #bae6fd;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    font-style: italic;
+    color: #bae6fd; /* Azul muito claro para contraste */
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #93c5fd;
+}
+
+/* ==========================================================================
+   CONTEÚDO PRINCIPAL E BLOCOS (BEGE/BRANCO)
+   ========================================================================== */
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.conteudo-secao {
+    margin-bottom: 40px;
+    background: #ffffff; /* Blocos brancos contrastando sobre o fundo bege */
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(15, 23, 42, 0.05); /* Sombra leve e moderna */
+    border-left: 6px solid #1e3a8a; /* Barra vertical em Azul Escuro */
+}
+
+h2 {
+    font-size: 1.6rem;
+    color: #0f172a;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #334155;
+    text-align: justify;
+}
+
+strong {
+    color: #1e3a8a; /* Destaques importantes herdam azul escuro */
+}
+
+/* ==========================================================================
+   GRID DE PERSONAGENS (CARDS)
+   ========================================================================== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1-fr)); /* Adapta conforme o tamanho da tela */
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px); /* Efeito flutuante moderno no card */
+    box-shadow: 0 10px 15px rgba(15, 23, 42, 0.1);
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    color: #1e3a8a;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #bae6fd;
+    padding-bottom: 5px;
+}
+
+/* LISTAS E CITAÇÕES */
+ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 12px;
+    color: #334155;
+}
+
+blockquote {
+    background-color: #e0f2fe; /* Caixa azul claro para frases de efeito */
+    border-left: 4px solid #0284c7;
+    padding: 20px;
+    margin: 25px 0;
+    font-style: italic;
+    color: #0369a1;
+    font-size: 1.1rem;
+    border-radius: 0 8px 8px 0;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #e2e8f0;
+    margin: 40px 0;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+    border-top: 4px solid #1e3a8a;
+}
